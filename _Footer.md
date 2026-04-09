@@ -1,1 +1,1 @@
-<a href="https://en.wikipedia.org/wiki/Mera_Naam_Joker">*Mera Naam Joker*</a>. Directed by Raj Kapoor, RKFilms, 1970.
+Nanda, Ritu. <a href="https://archive.org/details/rajkapoorspeaks0000nand/mode/2up">*Raj Kapoor Speaks*</a>. Penguin Books India, 2002.
