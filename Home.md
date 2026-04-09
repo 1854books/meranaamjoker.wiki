@@ -1,2 +1,1 @@
-
-![](https://learningandcreativity.com/silhouette/wp-content/uploads/sites/3/2020/12/Mera-Naam-Joker-release-18.12.1970-1024x712.jpg)
+![](https://github.com/1854books/meranaamjoker/blob/fb0ede05b134e16e67718d5bbc67448b70ab6ed3/RKFilms.jpg)
